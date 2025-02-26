@@ -1,4 +1,4 @@
-# Aplicaciones Móviles
+## Aplicaciones Móviles
 
 En este repositorio se subirán todos los proyectos en flutter de la materia Desarrollo de Aplicaciones Móviles Híbridas del semestre Enero-Junio 2025
 
@@ -7,7 +7,7 @@ En este repositorio se subirán todos los proyectos en flutter de la materia Des
 (Documentación pendiente).
 
 
-## Errores que pueden ocurrir al querer subir tus archivos.
+### Errores que pueden ocurrir al querer subir tus archivos.
 ```
 To https://github.com/nombre_usuario/nombre_repositorio.git
  ! [rejected]        main -> main (fetch first)
@@ -35,7 +35,7 @@ To https://github.com/nombre_usuario/nombre_repositorio.git
    6011bba..211e63f  main -> main
 branch 'main' set up to track 'origin/main'.
 ```
-## Clonar un repositorio
+### Clonar un repositorio
 
 Al crear un repositorio, existe como un repositorio remoto. Puedes clonar tu repositorio para crear una copia local en tu computadora y sincronizarla entre las dos
 ubicaciones.
