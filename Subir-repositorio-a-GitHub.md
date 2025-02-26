@@ -25,7 +25,7 @@
 8. git remote add origin <url>
 9. git push -u origin main
 ```
-### Errores que pueden ocurrir al querer subir tus archivos.
+## Errores que pueden ocurrir al querer subir tus archivos.
 ```
 To https://github.com/nombre_usuario/nombre_repositorio.git
  ! [rejected]        main -> main (fetch first)
@@ -53,7 +53,7 @@ To https://github.com/nombre_usuario/nombre_repositorio.git
    6011bba..211e63f  main -> main
 branch 'main' set up to track 'origin/main'.
 ```
-### Clonar un repositorio
+## Clonar un repositorio
 
 Al crear un repositorio, existe como un repositorio remoto. Puedes clonar tu repositorio para crear una copia local en tu computadora y sincronizarla entre las dos
 ubicaciones.
