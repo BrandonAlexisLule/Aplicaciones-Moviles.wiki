@@ -1,4 +1,4 @@
-## Subir repositorio a Github.
+### Pasos para subir un repositorio a GitHub.
 
 1. INICIALIZA repositorio con ```git init```. En cada paso PRESIONA la tecla ENTER después de poner algún comando para que se guarden los cambios y se pueda continuar.
 2. REVISA con ```git status``` que aún no tenemos nada subido, las letras en color rojo indican que son los archivos que aún no se han subido.
