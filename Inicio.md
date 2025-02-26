@@ -13,9 +13,14 @@ Temario:
 * Column
 * SingleScrollChildView
 * Image
-* 
-* 
-* 
-* 
-* 
-* 
+* TextInput
+* Crear Widgets
+* Crear Widgets con parámetros requeridos y opcionales
+* List.builder
+* Navegación y barra de navegación
+* Switch
+* Slivers
+* Instalación de plugins (pub.dev)
+* Provider
+* Navegación en una aplicación con NavigationBar
+* Routes (rutas)
