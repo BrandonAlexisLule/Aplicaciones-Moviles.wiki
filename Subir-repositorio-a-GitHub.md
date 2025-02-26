@@ -36,7 +36,11 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
-### Para corregirlos, debes hacer lo siguiente:
+
+### Solución de esos errores
+
+Para corregirlos, debes hacer lo siguiente:
+
 * ```git fetch origin main:tmp```
 * ```git rebase tmp```
 * ```git push -u origin main```<br>
